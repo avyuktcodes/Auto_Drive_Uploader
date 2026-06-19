@@ -1,0 +1,11 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local credentials (SENSITIVE)
+credentials.json
+token.json
+
+# Test files
+test_file.txt
